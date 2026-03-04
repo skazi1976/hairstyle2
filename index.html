@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Multi-Styler Pro | Professional 7-in-1 Styling System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --brand-rose: #fce7f3;
+            --brand-gold: #d4af37;
+            --brand-dark: #2d2d2d;
+            --brand-accent: #fb7185;
+        }
+        body {
+            font-family: 'Assistant', sans-serif;
+            background-color: #ffffff;
+        }
+        .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .rose-gradient {
+            background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 100%);
+        }
+        .btn-pinterest {
+            background-color: var(--brand-dark);
+            transition: all 0.3s ease;
+        }
+        .btn-pinterest:hover {
+            background-color: var(--brand-accent);
+            transform: scale(1.02);
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 2rem;
+        }
+        .video-container video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .floating-badge {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-rose-100">
+
+    <!-- Promo Banner -->
+    <div class="bg-rose-50 text-rose-600 py-2 px-4 text-[10px] font-bold uppercase tracking-[0.2em] text-center border-b border-rose-100">
+        ✨ Global Best-Seller: 191+ Verified Reviews | Free Express Shipping ✨
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter flex items-center gap-2">
+                <i data-lucide="sparkles" class="text-rose-500"></i>
+                <span class="mt-1">GLAM<span class="text-rose-500 font-light italic">PRO</span></span>
+            </div>
+            <a href="https://s.click.aliexpress.com/e/_c37Wdocf" target="_blank" class="bg-rose-500 text-white px-6 py-2 rounded-full font-bold text-[10px] uppercase tracking-widest shadow-lg shadow-rose-200">
+                Shop Sale
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="rose-gradient pt-12 pb-20 px-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div class="text-center lg:text-left">
+                <h1 class="text-5xl md:text-8xl serif italic leading-tight mb-6 tracking-tight text-slate-900">
+                    The Ultimate <br><span class="text-rose-500">Blowout Secret.</span>
+                </h1>
+                <p class="text-xl text-slate-500 font-medium mb-10 max-w-lg mx-auto lg:mx-0 leading-relaxed italic">
+                    Why spend $500? Get professional 100,000 RPM performance and salon-grade results for just $89.64.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
+                    <a href="https://s.click.aliexpress.com/e/_c37Wdocf" target="_blank" class="btn-pinterest text-white px-12 py-5 rounded-2xl font-black text-xl shadow-2xl flex items-center justify-center gap-3">
+                        Claim 42% Off Now <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute -inset-10 bg-rose-300/20 blur-[100px] rounded-full"></div>
+                <!-- Main Visual Image -->
+                <img src="https://ae-pic-a1.aliexpress-media.com/kf/S030996afea964f8283c2b5674695ff4ag.jpg?has_lang=1&ver=1_960x960q75.jpg_.avif" alt="[מעצב שיער מקצועי]" class="relative z-10 w-full rounded-[3rem] shadow-2xl">
+                <div class="floating-badge absolute -bottom-6 -right-6 bg-white p-6 rounded-3xl shadow-xl border border-rose-100 z-20">
+                    <p class="text-[10px] font-bold text-rose-400 uppercase tracking-widest">Limited Price</p>
+                    <p class="text-3xl font-black text-slate-900">$89.64</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Video Demonstration -->
+    <section class="py-24 bg-white px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="mb-12">
+                <h2 class="text-4xl md:text-6xl serif italic mb-4">See the Magic in Motion</h2>
+                <p class="text-slate-400 font-bold uppercase tracking-[0.3em] text-[10px]">High-Speed Airflow Styling</p>
+            </div>
+            <div class="video-container shadow-[0_50px_100px_-20px_rgba(0,0,0,0.2)] border-8 border-rose-50">
+                <video autoplay muted loop playsinline controls class="rounded-[1.5rem]">
+                    <source src="https://video.aliexpress-media.com/play/u/ae_sg_item/4233605373/p/1/e/6/t/10301/5000245844548.mp4?from=chrome&definition=h265" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <p class="mt-8 text-slate-500 italic max-w-xl mx-auto">
+                No extreme heat. No damage. Just the "Coanda Effect" wrapping your hair effortlessly for the perfect Hollywood curl.
+            </p>
+        </div>
+    </section>
+
+    <!-- Tech Specs (Clean/Aesthetic) -->
+    <section class="py-24 bg-rose-50/50 border-y border-rose-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="order-2 lg:order-1">
+                    <img src="https://ae01.alicdn.com/kf/S59cd984664ee4334aa2c7b643ebaa840a.png" alt="[מפרט טכני של המוצר]" class="w-full rounded-[3rem] shadow-xl">
+                </div>
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-4xl md:text-6xl serif italic mb-10 leading-tight">Masterfully <br><span class="text-rose-500">Engineered.</span></h2>
+                    <div class="space-y-8">
+                        <div class="flex gap-6 items-start">
+                            <div class="w-12 h-12 bg-white rounded-2xl shadow-sm flex items-center justify-center text-rose-500 shrink-0"><i data-lucide="zap"></i></div>
+                            <div>
+                                <h4 class="font-bold text-lg uppercase tracking-wider mb-2 italic">100,000 RPM Core</h4>
+                                <p class="text-slate-500 text-sm leading-relaxed">Brushless digital motor generates high-pressure airflow for instant, salon-level drying.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 items-start">
+                            <div class="w-12 h-12 bg-white rounded-2xl shadow-sm flex items-center justify-center text-rose-500 shrink-0"><i data-lucide="thermometer"></i></div>
+                            <div>
+                                <h4 class="font-bold text-lg uppercase tracking-wider mb-2 italic">Smart Thermal Protection</h4>
+                                <p class="text-slate-500 text-sm leading-relaxed">Measures heat constantly to stay under damage thresholds. 3 speeds & 3 temps available.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 items-start">
+                            <div class="w-12 h-12 bg-white rounded-2xl shadow-sm flex items-center justify-center text-rose-500 shrink-0"><i data-lucide="wind"></i></div>
+                            <div>
+                                <h4 class="font-bold text-lg uppercase tracking-wider mb-2 italic">Ionic Coating</h4>
+                                <p class="text-slate-500 text-sm leading-relaxed">Negative ions reduce static and frizz, sealing the cuticle for ultimate shine.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Feed -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-6xl serif italic mb-6">Styling Gallery</h2>
+                <div class="flex justify-center gap-1 text-rose-400 mb-4">
+                    <i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i>
+                </div>
+                <p class="text-slate-400 text-sm font-medium uppercase tracking-widest italic">Captured by our verified buyers</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="https://ae-pic-a1.aliexpress-media.com/kf/A4269268740404e75b4a98a509b5aaeeer.jpg_640x640.jpg" class="rounded-3xl shadow-md w-full aspect-[4/5] object-cover" alt="Real Result 1">
+                <img src="https://ae-pic-a1.aliexpress-media.com/kf/Aedfc1d8eb8ca4c5298c06200677b1e1cX.jpg_640x640.jpg" class="rounded-3xl shadow-md w-full aspect-[4/5] object-cover translate-y-6" alt="Real Result 2">
+                <img src="https://ae-pic-a1.aliexpress-media.com/kf/A125c2f735e0f43a3b468e2718dc5c121d.jpg_640x640.jpg" class="rounded-3xl shadow-md w-full aspect-[4/5] object-cover" alt="Real Result 3">
+                <img src="https://ae-pic-a1.aliexpress-media.com/kf/A6e4f1f4d00394abeb00bebdd6fe83f65D.jpg_640x640.jpg" class="rounded-3xl shadow-md w-full aspect-[4/5] object-cover translate-y-6" alt="Real Result 4">
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison -->
+    <section class="py-24 bg-white overflow-hidden px-6">
+        <div class="max-w-5xl mx-auto border-4 border-rose-100 rounded-[4rem] p-12 md:p-24 text-center relative">
+            <div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-white px-8 py-2 border border-rose-100 rounded-full font-bold text-xs text-rose-400 uppercase tracking-widest">The Smart Choice</div>
+            <h2 class="text-4xl md:text-7xl serif italic mb-8">Performance <br>Meets Value.</h2>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-12 mb-16">
+                <div class="opacity-30">
+                    <p class="text-xs font-bold uppercase tracking-widest mb-2">Luxury Brands</p>
+                    <p class="text-4xl font-light line-through italic text-slate-400">$599.00</p>
+                </div>
+                <i data-lucide="arrow-right" class="text-rose-200 hidden md:block" size="48"></i>
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest mb-2 text-rose-500">Your Special Price</p>
+                    <p class="text-8xl font-black tracking-tighter text-slate-900">$89.64</p>
+                </div>
+            </div>
+            <a href="https://s.click.aliexpress.com/e/_c37Wdocf" target="_blank" class="btn-pinterest text-white px-16 py-7 rounded-2xl font-black text-2xl shadow-2xl inline-block uppercase tracking-widest italic">
+                Get the Direct Link
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-24 px-6 text-center lg:text-left">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-16">
+            <div>
+                <div class="text-2xl font-black tracking-tighter flex items-center gap-2 text-white mb-4 justify-center lg:justify-start">
+                    <i data-lucide="sparkles" class="text-rose-500"></i>
+                    <span>GLAMPRO</span>
+                </div>
+                <p class="max-w-sm text-sm italic">Premium hair technology. Designed for long-lasting styles and protected hair health. Direct sourcing for the modern consumer.</p>
+            </div>
+            <div class="text-[9px] font-bold uppercase tracking-[0.5em] text-slate-600">
+                <div class="flex gap-10 mb-8 justify-center lg:justify-end text-slate-400">
+                    <a href="https://s.click.aliexpress.com/e/_c37Wdocf" target="_blank">AliExpress Store</a>
+                    <a href="#">Pinterest Board</a>
+                </div>
+                <p>© 2026 GLAM-PRO SYSTEMS. ALL RIGHTS RESERVED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] z-[100] drop-shadow-2xl">
+        <a href="https://s.click.aliexpress.com/e/_c37Wdocf" target="_blank" class="flex items-center justify-between bg-rose-500 text-white p-5 rounded-full font-bold text-lg shadow-xl active:scale-95 transition-transform border border-rose-400">
+           <span class="tracking-widest uppercase text-[12px] ml-4 italic">Get Discount</span>
+           <span class="font-black mr-4">$89.64</span>
+        </a>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
